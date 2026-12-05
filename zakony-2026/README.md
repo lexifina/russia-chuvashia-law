@@ -1,6 +1,6 @@
 # Chuvash Republic: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 12 versions, from 2026-02-20 (latest in force: 2026-11-27) · <http://publication.pravo.gov.ru/documents/block/region21>
+Законы 2026 · 13 versions, from 2026-02-20 (latest in force: 2026-12-04) · <http://publication.pravo.gov.ru/documents/block/region21>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -63,6 +63,10 @@
 | Закон № 60 | [60.md](60.md) | 1 | 2026-11-27 |
 | Закон № 61 | [61.md](61.md) | 1 | 2026-11-27 |
 | Закон № 62 | [62.md](62.md) | 1 | 2026-11-27 |
+| Закон № 63 | [63.md](63.md) | 1 | 2026-12-04 |
+| Закон № 64 | [64.md](64.md) | 1 | 2026-12-04 |
+| Закон № 65 | [65.md](65.md) | 1 | 2026-12-04 |
+| Закон № 66 | [66.md](66.md) | 1 | 2026-12-04 |
 | Закон № 7 | [7.md](7.md) | 1 | 2026-02-23 |
 | Закон № 8 | [8.md](8.md) | 1 | 2026-02-23 |
 | Закон № 9 | [9.md](9.md) | 1 | 2026-02-23 |
