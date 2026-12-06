@@ -6,8 +6,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Chuvash Republic: Official Internet Portal of Legal Information (region21) · `russia/chuvashia/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-05 05:32 UTC**.
-- Acts held here: 1 242; current at the source: 1 242; changed at the source since the version held here: 4; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-06 05:31 UTC**.
+- Acts held here: 1 246; current at the source: 1 246; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.md). For programs: [data/checks/latest.json](data/checks/latest.json).
