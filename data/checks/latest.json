@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:20:00Z",
+ "generated": "2026-12-07T06:16:31Z",
  "latest": {
   "pravo-chuvashia|russia/chuvashia/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1246,
     "source_in_scope": 1246
    },
-   "check_id": "ru-pravo-chuvashia-20261206T053039Z",
+   "check_id": "ru-pravo-chuvashia-20261207T052900Z",
    "commits": null,
    "corpus": "russia/chuvashia/acts",
    "error": null,
-   "finished": "2026-12-06T05:31:18Z",
+   "finished": "2026-12-07T05:29:35Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region21: 1246 law-type documents listed (every page read); 1246 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1246 law-type documents in block region21; newest published 2026-12-04",
    "source": "pravo-chuvashia",
-   "started": "2026-12-06T05:30:39Z",
+   "started": "2026-12-07T05:29:00Z",
    "unexplained": 0,
    "update": {
     "parts": []
