@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Chuvash Republic only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-13 15:04 UTC, Chuvash Republic: Official Internet Portal of Legal Information (region21): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-14 15:04 UTC, Chuvash Republic: Official Internet Portal of Legal Information (region21): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-14 15:04](checks/2026-12.md#ru-pravo-chuvashia-20261214t150442z) | pravo-chuvashia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 14:05](checks/2026-12.md#ru-pravo-chuvashia-20261214t140500z) | pravo-chuvashia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 13:04](checks/2026-12.md#ru-pravo-chuvashia-20261214t130447z) | pravo-chuvashia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 12:04](checks/2026-12.md#ru-pravo-chuvashia-20261214t120454z) | pravo-chuvashia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 11:04](checks/2026-12.md#ru-pravo-chuvashia-20261214t110435z) | pravo-chuvashia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 10:34](checks/2026-12.md#ru-pravo-chuvashia-20261214t103414z) | pravo-chuvashia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 09:04](checks/2026-12.md#ru-pravo-chuvashia-20261214t090427z) | pravo-chuvashia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 08:04](checks/2026-12.md#ru-pravo-chuvashia-20261214t080431z) | pravo-chuvashia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 05:16](checks/2026-12.md#ru-pravo-chuvashia-20261214t051650z) | pravo-chuvashia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 15:04](checks/2026-12.md#ru-pravo-chuvashia-20261213t150426z) | pravo-chuvashia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 14:04](checks/2026-12.md#ru-pravo-chuvashia-20261213t140435z) | pravo-chuvashia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 13:04](checks/2026-12.md#ru-pravo-chuvashia-20261213t130433z) | pravo-chuvashia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
