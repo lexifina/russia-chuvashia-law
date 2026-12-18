@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17T15:08:09Z",
+ "generated": "2026-12-18T23:41:39Z",
  "latest": {
   "pravo-chuvashia|russia/chuvashia/acts": {
-   "attempt": 8,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-chuvashia-20261217T150433Z",
+   "check_id": "ru-pravo-chuvashia-20261218T120432Z",
    "commits": null,
    "corpus": "russia/chuvashia/acts",
    "error": "RuntimeError: russia-chuvashia-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-17T15:04:34Z",
+   "finished": "2026-12-18T12:04:34Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-chuvashia",
-   "started": "2026-12-17T15:04:33Z",
+   "started": "2026-12-18T12:04:32Z",
    "unexplained": 0,
    "verify": null
   }
